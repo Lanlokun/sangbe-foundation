@@ -94,8 +94,8 @@ export const teamMembers: TeamMember[] = [
     image: "/images/team/sallah.jpeg",
   },
   {
-    slug: "mubarak-hessein",
-    name: "Mubarak Hessein",
+    slug: "mubarak-hussein",
+    name: "Mubarak Hussein",
     role: "Consultant & Advisor",
     chapter: "USA Chapter",
     category: "representatives",
