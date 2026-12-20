@@ -116,6 +116,16 @@ export const teamMembers: TeamMember[] = [
   category: "management",
   image: "/images/team/eboutouray.jpeg",
 },
+
+{
+ slug: "robin-griffin",
+  name: "Robin Griffin",
+  role: "Resource Mobilisation and Crowdfunding Campaign Manager",
+  chapter: "USA Chapter",
+  category: "management",
+  image: "/images/team/robin.jpeg",
+}
+
 ];
 
 export function getTeamMember(slug: string) {
